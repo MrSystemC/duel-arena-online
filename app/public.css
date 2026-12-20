@@ -1,0 +1,187 @@
+.training-hdr {
+  min-height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-block: 12px;
+}
+.training-hdr .brand {
+  display: inline-flex;
+}
+.demo-message {
+  display: grid;
+  gap: 4px;
+  padding-left: 13px;
+  border-left: 5px solid var(--yellow);
+}
+.demo-message span {
+  font-size: 0.886rem;
+  color: var(--sub);
+}
+.open-admin {
+  display: grid;
+  gap: 24px;
+}
+.open-admin > .note {
+  margin: 0;
+}
+.open-intro {
+  padding: clamp(22px, 3vw, 40px);
+  background: #c9b5ff;
+  display: flex;
+  justify-content: space-between;
+  gap: 22px;
+  align-items: center;
+  isolation: isolate;
+  position: relative;
+}
+.open-intro:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: radial-gradient(#49377f52 1.6px, transparent 1.6px);
+  background-size: 8px 8px;
+  mask-image: linear-gradient(100deg, transparent 37%, black 98%);
+}
+.open-intro h2 {
+  text-transform: uppercase;
+  transform: skew(-6deg);
+  font-size: clamp(1.48rem, 2.1vw, 2.12rem);
+}
+.open-intro p {
+  max-width: 610px;
+  margin-top: 12px;
+}
+.open-intro .row {
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+.open-intro > .art {
+  width: clamp(140px, 16vw, 205px);
+  margin: -12px 5% -12px 0;
+  transform: rotate(8deg);
+}
+.open-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+.open-metrics > .panel {
+  padding: 20px;
+  display: grid;
+  gap: 11px;
+}
+.open-metrics span {
+  font-weight: 550;
+  font-size: 0.95rem;
+}
+.open-metrics b {
+  font-family: var(--display);
+  font-size: 1.75rem;
+}
+.summary-games {
+  padding: 24px;
+}
+.summary-games h3 {
+  margin-bottom: 20px;
+}
+.summary-games .row {
+  display: grid;
+  grid-template-columns: minmax(200px, 28%) minmax(0, 1fr) 70px;
+  padding: 8px 0;
+  gap: 20px;
+}
+.summary-games .row > b {
+  text-align: right;
+}
+.bar-rail {
+  height: 13px;
+  border-radius: 20px;
+  border: 1.4px solid var(--ink);
+  background: #efeee8;
+  overflow: hidden;
+}
+.bar-rail i {
+  display: block;
+  height: 100%;
+  background: var(--tone);
+}
+.flag > .lucide {
+  height: 16px;
+  margin-right: 6px;
+}
+@media (max-width: 850px) {
+  .training-hdr {
+    flex-wrap: wrap;
+  }
+  .training-hdr .brand span {
+    font-size: 1.3rem;
+  }
+  .training-hdr .brand .bolt {
+    width: 29px;
+  }
+  .training-hdr .demo-message {
+    order: 3;
+    flex: 0 0 100%;
+    font-size: 0.925rem;
+  }
+  .open-intro > .art {
+    margin-right: 0;
+    width: 120px;
+  }
+  .open-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+  }
+}
+@media (max-width: 620px) {
+  .open-intro > .art {
+    position: absolute;
+    right: 4%;
+    top: 20px;
+    width: 66px;
+  }
+  .open-intro {
+    padding: 19px;
+  }
+  .open-intro h2 {
+    width: 68%;
+    font-size: 1.35rem;
+  }
+  .open-intro .btn {
+    width: 100%;
+  }
+  .open-intro p {
+    margin-top: 19px;
+  }
+  .training-hdr .row {
+    gap: 6px;
+  }
+  .training-hdr .btn {
+    font-size: 0.84rem;
+    padding-inline: 9px;
+  }
+  .open-metrics .panel {
+    padding: 14px;
+  }
+  .open-metrics b {
+    font-size: 1.45rem;
+  }
+  .open-metrics span {
+    font-size: 0.855rem;
+  }
+  .summary-games {
+    padding: 16px;
+  }
+  .summary-games .row {
+    grid-template-columns: 1fr 54px;
+    gap: 9px;
+  }
+  .bar-rail {
+    grid-row: 2;
+    grid-column: span 2;
+    height: 8px;
+  }
+}

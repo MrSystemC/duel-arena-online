@@ -1,0 +1,16 @@
+node_modules/
+.env*
+.wrangler/
+.sites-runtime/
+*.sqlite*
+*.log
+*.tsbuildinfo
+dist/
+worker/index.js
+.DS_Store
+
+__pycache__/
+*.pyc
+
+.work/
+.duel/
